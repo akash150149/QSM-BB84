@@ -44,7 +44,7 @@ QSM-BB84/
 ### 1. Clone & Set Up Environment
 
 ```powershell
-git clone https://github.com/YOUR_USERNAME/QSM-BB84.git
+git clone https://github.com/akash150149/QSM-BB84.git
 cd QSM-BB84
 
 python -m venv .venv
